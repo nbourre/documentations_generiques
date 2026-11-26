@@ -1,6 +1,7 @@
 # Note pour Retropie
 
 - [Note pour Retropie](#note-pour-retropie)
+- [Gestion de la borne d'arcade (scripts, SFTP, Godot, backup/migration)](gestion_arcade.md)
 - [Fichier de configuration EmulationStation](#fichier-de-configuration-emulationstation)
   - [Changer le konami code](#changer-le-konami-code)
     - [Si bogue](#si-bogue)
